@@ -23,13 +23,13 @@ jobs:
             name: mingw32
             extra_libs:
             lib_parms:
-            extra_parms: --with-system-fmt
+            extra_parms:
           - sys: UCRT64
             arch: x86-64
             name: ucrt64
             extra_libs: libusb:p libftdi:p fmt:p
             lib_parms: --with-usbsid --with-exsid
-            extra_parms:
+            extra_parms: --with-system-fmt
     steps:
     - uses: msys2/setup-msys2@v2
       with:
